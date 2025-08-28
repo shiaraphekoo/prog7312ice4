@@ -1,0 +1,14 @@
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\progice4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\progice4.AssemblyInfoInputs.cache
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\progice4.AssemblyInfo.cs
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\progice4.csproj.CoreCompileInputs.cache
+C:\Users\pheko\source\repos\progice4\bin\Debug\net8.0\progice4.exe
+C:\Users\pheko\source\repos\progice4\bin\Debug\net8.0\progice4.deps.json
+C:\Users\pheko\source\repos\progice4\bin\Debug\net8.0\progice4.runtimeconfig.json
+C:\Users\pheko\source\repos\progice4\bin\Debug\net8.0\progice4.dll
+C:\Users\pheko\source\repos\progice4\bin\Debug\net8.0\progice4.pdb
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\progice4.dll
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\refint\progice4.dll
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\progice4.pdb
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\progice4.genruntimeconfig.cache
+C:\Users\pheko\source\repos\progice4\obj\Debug\net8.0\ref\progice4.dll
